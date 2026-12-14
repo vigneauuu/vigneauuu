@@ -9,7 +9,7 @@
   <a href="mailto:nicolassvigneau@gmail.com">Contacto</a>
 </p>
 
-Estudio Ingeniería Civil en Informática y Telecomunicaciones en la Universidad Diego Portales, en Santiago de Chile. Me interesa cómo se conectan las aplicaciones, las redes y los equipos que usamos a diario. En casa uso Linux y en la cancha juego básquet.
+Estudio Ingeniería Civil en Informática y Telecomunicaciones en la Universidad Diego Portales, en Santiago de Chile. Me interesa entender cómo funcionan las cosas: desde una consulta DNS hasta una aplicación que corre en una televisión antigua. En casa uso Linux y en la cancha juego básquet.
 
 ## Investigación · Práctica I
 
@@ -32,9 +32,12 @@ El resultado cambia según lo que quieras filtrar. En mi evaluación global de D
 
 ## Mi stack
 
-<p align="center">
-  <img src="./assets/toolkit.svg" width="100%" alt="C++, C, Python, Java, FastAPI, PostgreSQL, MongoDB, Redis, Google Cloud, AWS, Docker, Kubernetes, Nginx, Vercel, Linux, Bash, Kali Linux, Metasploit, Burp Suite, Wireshark, Arduino, VS Code, React, Next.js, TypeScript, Tailwind CSS, JavaScript, Node.js, Express y HTML" />
-</p>
+| Área | Tecnologías utilizadas | Ejemplo |
+| --- | --- | --- |
+| Desarrollo | JavaScript, Node.js, Express, HTML, CSS, SVG | [Teclea.io](https://teclea-io.vercel.app) y [API de tienda](https://github.com/vigneauuu/Entrega3WEB) |
+| Datos y automatización | Python, SQLite, PostgreSQL, pytest | [Práctica DNS](https://github.com/vigneauuu/Practica_DNS_VPN) y [API de tienda](https://github.com/vigneauuu/Entrega3WEB) |
+| Sistemas y redes | Linux, Bash, Docker, RabbitMQ, Wireshark, FFmpeg, Jellyfin, DNS | [MatiFlix](https://vigneauuu.github.io/portafolio/#proyecto-orsay), [AMQP](https://github.com/vigneauuu/RabbitMQ) y [SSH](https://github.com/vigneauuu/lab4-criptografia-ssh-aesgcm) |
+| Formación | C++, Java | [Programación UDP](https://github.com/vigneauuu/ProgramacionUdp) |
 
 [Ver cómo uso estas herramientas en mis proyectos](https://vigneauuu.github.io/portafolio/#herramientas)
 
@@ -52,4 +55,4 @@ El resultado cambia según lo que quieras filtrar. En mi evaluación global de D
 
 Llevo más de dos años como asistente de servicio de Valsegur en estaciones terminales del Metro de Santiago. Atiendo a pasajeros, me coordino por radio y reviso trenes. Antes trabajé un año en ventas y caja en la panadería de mi familia.
 
-[Más sobre mí y un tiro al aro](https://vigneauuu.github.io/portafolio/#sobre-mi) · [Todos mis repositorios](https://github.com/vigneauuu?tab=repositories)
+[Más sobre mí](https://vigneauuu.github.io/portafolio/#sobre-mi) · [Todos mis repositorios](https://github.com/vigneauuu?tab=repositories)
