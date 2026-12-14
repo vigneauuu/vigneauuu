@@ -34,10 +34,14 @@ El resultado cambia según lo que quieras filtrar. En mi evaluación global de D
 
 | Área | Tecnologías utilizadas | Ejemplo |
 | --- | --- | --- |
-| Desarrollo | JavaScript, Node.js, Express, HTML, CSS, SVG | [Teclea.io](https://teclea-io.vercel.app) y [API de tienda](https://github.com/vigneauuu/Entrega3WEB) |
-| Datos y automatización | Python, SQLite, PostgreSQL, pytest | [Práctica DNS](https://github.com/vigneauuu/Practica_DNS_VPN) y [API de tienda](https://github.com/vigneauuu/Entrega3WEB) |
-| Sistemas y redes | Linux, Bash, Docker, RabbitMQ, Wireshark, FFmpeg, Jellyfin, DNS | [MatiFlix](https://vigneauuu.github.io/portafolio/#proyecto-orsay), [AMQP](https://github.com/vigneauuu/RabbitMQ) y [SSH](https://github.com/vigneauuu/lab4-criptografia-ssh-aesgcm) |
-| Formación | C++, Java | [Programación UDP](https://github.com/vigneauuu/ProgramacionUdp) |
+| Desarrollo web | JavaScript, Node.js, Express, HTML, CSS, SVG, Bootstrap, Fetch API, OpenAPI/Swagger | [Teclea.io](https://teclea-io.vercel.app) y [API de tienda](https://github.com/vigneauuu/Entrega3WEB) |
+| Datos y automatización | Python, SQLite, PostgreSQL, Neon, pytest, dnspython, HTTPX | [Práctica DNS](https://github.com/vigneauuu/Practica_DNS_VPN) y [API de tienda](https://github.com/vigneauuu/Entrega3WEB) |
+| Sistemas y redes | Linux, Bash, Docker, Docker Compose, RabbitMQ, AMQP, Pika, Scapy, Wireshark, FFmpeg, Jellyfin, systemd, DNS, DoH, DoT, DNSSEC | [MatiFlix](https://vigneauuu.github.io/portafolio/#proyecto-orsay), [AMQP](https://github.com/vigneauuu/RabbitMQ) y [SSH](https://github.com/vigneauuu/lab4-criptografia-ssh-aesgcm) |
+| Servicios y persistencia web | TypeScript, Drizzle ORM, Cloudflare Workers/D1, Turso (libSQL) | [Teclea.io](https://teclea-io.vercel.app) · tecnologías presentes en el proyecto |
+| Seguridad aplicada (laboratorios) | JWT, bcryptjs, OpenSSH, AES-GCM, RSA-OAEP, Scrypt, Burp Suite, cURL | [API](https://github.com/vigneauuu/Entrega3WEB) · [SSH](https://github.com/vigneauuu/lab4-criptografia-ssh-aesgcm) · [HTTP](https://github.com/vigneauuu/Lab2-Criptografia) |
+| Formación | C++, Java, Handlebars, estructuras de datos | [Programación UDP](https://github.com/vigneauuu/ProgramacionUdp) |
+
+Estas tecnologías describen proyectos y experiencias de formación; no implican el mismo nivel de dominio en todas ellas.
 
 [Ver cómo uso estas herramientas en mis proyectos](https://vigneauuu.github.io/portafolio/#herramientas)
 
