@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://matias-vigneau.vercel.app/"><strong>Portafolio</strong></a>
+  <a href="https://vigneauuu.github.io/portafolio/"><strong>Portafolio</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/vigneauuu?tab=repositories">Repositorios</a>
   &nbsp;·&nbsp;
@@ -16,13 +16,15 @@
   <img src="./assets/toolkit.svg" width="100%" alt="C++, C, Python, Java, FastAPI, PostgreSQL, MongoDB, Redis, Google Cloud, AWS, Docker, Kubernetes, Nginx, Vercel, Linux, Bash, Kali Linux, Metasploit, Burp Suite, Wireshark, Arduino, VS Code, React, Next.js, TypeScript, Tailwind CSS, JavaScript, Node.js, Express y HTML" />
 </p>
 
-## DNS protector
+## Práctica I · DNS y control parental
 
-**[Caracterización de servicios DNS y perfiles de protección →](https://github.com/vigneauuu/Practica_DNS_VPN)**
+**¿Qué bloquea un DNS familiar?** En mi práctica en la Universidad Diego Portales desarrollé `pdns-lab` en Python y comparé 20 perfiles de nueve proveedores desde una red residencial chilena.
 
-Proyecto en desarrollo para estudiar cómo responden distintos servicios de DNS protector. Incluye un corpus documentado, consultas controladas y análisis reproducibles.
+Los ocho filtros parentales bloquearon los 22 sitios para adultos de referencia. Solo dos incluían las apuestas en su política. DNS4EU Infantil bloqueó 40 de los 42 dominios de la lista de Subtel y Mullvad Familiar, 39.
 
-<code>Python</code> <code>DNS</code> <code>pytest</code>
+[Comparar resultados en mi portafolio](https://vigneauuu.github.io/portafolio/#proyecto-dns) · [Informe, código y datos](https://github.com/vigneauuu/Practica_DNS_VPN#resumen-del-estudio-y-resultados)
+
+<code>Python</code> <code>SQLite</code> <code>DNS</code> <code>pytest</code>
 
 ---
 
