@@ -1,14 +1,34 @@
 <p align="center">
-  <img src="./assets/basketball-header.svg" width="100%" alt="Matías Vigneau — Estudiante de Ingeniería Civil en Informática y Telecomunicaciones" />
+  <a href="https://vigneauuu.github.io/portafolio/"><img src="./assets/basketball-header.svg" width="100%" alt="Matías Vigneau · Software, redes y sistemas · Ingeniería Civil en Informática y Telecomunicaciones, UDP" /></a>
 </p>
 
 <p align="center">
-  <a href="https://vigneauuu.github.io/portafolio/"><strong>Portafolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/vigneauuu?tab=repositories">Repositorios</a>
-  &nbsp;·&nbsp;
+  <a href="https://vigneauuu.github.io/portafolio/"><strong>Portafolio</strong></a> ·
+  <a href="https://vigneauuu.github.io/portafolio/#experiencia">Experiencia</a> ·
+  <a href="https://www.linkedin.com/in/matiasvigneau/">LinkedIn</a> ·
   <a href="mailto:nicolassvigneau@gmail.com">Contacto</a>
 </p>
+
+Estudio Ingeniería Civil en Informática y Telecomunicaciones en la Universidad Diego Portales, en Santiago de Chile. Me interesa cómo se conectan las aplicaciones, las redes y los equipos que usamos a diario. En casa uso Linux y en la cancha juego básquet.
+
+## Investigación · Práctica I
+
+**¿Qué tan confiable es un filtro parental?** Desarrollé `pdns-lab` en Python, hice 43.840 consultas DNS y diseñé un índice de 0 a 100 que combina eficacia, precisión, consistencia, transparencia y disponibilidad.
+
+El resultado cambia según lo que quieras filtrar. En mi evaluación global de DNS, **DNS4EU Infantil** lideró con **97,8 puntos**. Al evaluar solo contenido adulto, **AdGuard Familiar** pasó de 62,8 a **98,9 puntos** y quedó primero.
+
+[Explorar los resultados](https://vigneauuu.github.io/portafolio/#proyecto-dns) · [Informe final en PDF](https://vigneauuu.github.io/portafolio/assets/practica-i-matias-vigneau.pdf) · [Código y datos](https://github.com/vigneauuu/Practica_DNS_VPN)
+
+## Proyectos
+
+| Proyecto | Mi aporte |
+| --- | --- |
+| [Teclea.io](https://vigneauuu.github.io/portafolio/#proyecto-teclea) | Creé una escuela de mecanografía en español con guía de dedos, pruebas de velocidad y duelos en vivo. |
+| [MatiFlix](https://vigneauuu.github.io/portafolio/#proyecto-orsay) | Adapté una app para mi Samsung Orsay y la conecté a un servidor Jellyfin en Linux a través de la red de casa. |
+| [Notas UDP](https://vigneauuu.github.io/notas-udp/) | Hice una calculadora para simular promedios, eximición y nota de examen en mis ramos. [Código](https://github.com/vigneauuu/notas-udp) |
+| Tienda en equipo | Trabajé en las rutas y la autenticación de la [API en Express](https://github.com/vigneauuu/Entrega3WEB) y en las [pantallas de catálogo y administración](https://github.com/vigneauuu/Entrega4WEB). |
+| [SSH y AES-GCM](https://github.com/vigneauuu/lab4-criptografia-ssh-aesgcm) | Analicé la negociación SSH en Wireshark y verifiqué la autenticidad de 40 transacciones de laboratorio con Python. |
+| [Mensajería con RabbitMQ](https://github.com/vigneauuu/RabbitMQ) | En este laboratorio en equipo configuré variables de entorno y documenté cómo probar el envío de mensajes con Docker. |
 
 ## Mi stack
 
@@ -16,35 +36,20 @@
   <img src="./assets/toolkit.svg" width="100%" alt="C++, C, Python, Java, FastAPI, PostgreSQL, MongoDB, Redis, Google Cloud, AWS, Docker, Kubernetes, Nginx, Vercel, Linux, Bash, Kali Linux, Metasploit, Burp Suite, Wireshark, Arduino, VS Code, React, Next.js, TypeScript, Tailwind CSS, JavaScript, Node.js, Express y HTML" />
 </p>
 
-## Práctica I · DNS y control parental
-
-**¿Qué bloquea un DNS familiar?** En mi práctica en la Universidad Diego Portales desarrollé `pdns-lab` en Python y comparé 20 perfiles de nueve proveedores desde una red residencial chilena.
-
-Los ocho filtros parentales bloquearon los 22 sitios para adultos de referencia. Solo dos incluían las apuestas en su política. DNS4EU Infantil bloqueó 40 de los 42 dominios de la lista de Subtel y Mullvad Familiar, 39.
-
-[Comparar resultados en mi portafolio](https://vigneauuu.github.io/portafolio/#proyecto-dns) · [Informe, código y datos](https://github.com/vigneauuu/Practica_DNS_VPN#resumen-del-estudio-y-resultados)
-
-<code>Python</code> <code>SQLite</code> <code>DNS</code> <code>pytest</code>
-
----
+[Ver cómo uso estas herramientas en mis proyectos](https://vigneauuu.github.io/portafolio/#herramientas)
 
 <details>
-<summary><strong>Otros trabajos académicos</strong></summary>
+<summary><strong>Más trabajos de la UDP</strong></summary>
 
-### Desarrollo web
-
-- [API de tienda](https://github.com/vigneauuu/Entrega3WEB): backend con Node.js, Express, PostgreSQL y autenticación JWT.
-- [Interfaz de tienda](https://github.com/vigneauuu/Entrega4WEB): catálogo, carrito y administración conectados a una API.
-
-### Laboratorios
-
-- [Mensajería AMQP](https://github.com/vigneauuu/RabbitMQ): envío, recepción y observación de mensajes con RabbitMQ, Python y Docker.
-- [Seguridad y autenticación](https://github.com/vigneauuu/lab3-criptografia-mobileread): análisis documentado de hashes y autenticación.
-- [Criptografía — laboratorio 2](https://github.com/vigneauuu/Lab2-Criptografia): comparación de respuestas HTTP en una instancia local de DVWA.
-- [Criptografía — laboratorio 1](https://github.com/vigneauuu/Lab1-Criptografia): archivo de evidencias.
-
-### Ejercicios de programación
-
-- [Programación UDP](https://github.com/vigneauuu/ProgramacionUdp): C++, Java, estructuras de datos y desarrollo web.
+- [Programación y estructuras de datos](https://github.com/vigneauuu/ProgramacionUdp) en C++ y Java.
+- [Laboratorio 3](https://github.com/vigneauuu/lab3-criptografia-mobileread) sobre hashes y autenticación.
+- [Laboratorio 2](https://github.com/vigneauuu/Lab2-Criptografia) con una comparación de respuestas HTTP en un entorno local.
+- [Laboratorio 1](https://github.com/vigneauuu/Lab1-Criptografia) con las evidencias de la actividad.
 
 </details>
+
+## Fuera de la universidad
+
+Llevo más de dos años como asistente de servicio de Valsegur en estaciones terminales del Metro de Santiago. Atiendo a pasajeros, me coordino por radio y reviso trenes. Antes trabajé un año en ventas y caja en la panadería de mi familia.
+
+[Más sobre mí y un tiro al aro](https://vigneauuu.github.io/portafolio/#sobre-mi) · [Todos mis repositorios](https://github.com/vigneauuu?tab=repositories)
